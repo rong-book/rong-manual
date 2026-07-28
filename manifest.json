@@ -1,0 +1,16 @@
+{
+  "name": "蓉的说明书",
+  "short_name": "蓉的说明书",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EDE9E3",
+  "theme_color": "#EDE9E3",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
